@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-211502-8cqw",
+      "title": "Ariah Bloodmoon",
+      "commanders": [
+        "Ariah Bloodmoon"
+      ],
+      "guild": {
+        "id": "48CDB90B-75BE-E811-81AA-BEF9B8C3E82E",
+        "name": "Lionheartz",
+        "tag": "RAWR"
+      },
+      "dateStart": "2026-11-29T02:15:02.000Z",
+      "dateEnd": "2026-11-29T03:25:43.662Z",
+      "dateLabel": "28/11/2026, 21:15:02 - 28/11/2026, 22:25:43",
+      "url": "https://saltychopsticks.github.io/Pikachu/?report=20261128-211502-8cqw",
+      "publishedBy": "SaltyChopsticks",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 28,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 59
+      }
+    },
+    {
       "id": "20261128-190542-d2j1",
       "title": "Emperor Chopsticks, Emperor Santa Claws",
       "commanders": [
