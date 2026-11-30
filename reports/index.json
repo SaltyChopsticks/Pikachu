@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261129-192849-pl47",
+      "title": "Emperor Santa Claws",
+      "commanders": [
+        "Emperor Santa Claws"
+      ],
+      "guild": {
+        "id": "235CEB28-D634-E911-81AA-A77AA130EAB8",
+        "name": "Wait Till I Also Get My",
+        "tag": "BLoB"
+      },
+      "dateStart": "2026-11-30T00:28:49.000Z",
+      "dateEnd": "2026-11-30T01:35:53.229Z",
+      "dateLabel": "29/11/2026, 19:28:49 - 29/11/2026, 20:35:53",
+      "url": "https://saltychopsticks.github.io/Pikachu/?report=20261129-192849-pl47",
+      "publishedBy": "SaltyChopsticks",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 22,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 42,
+        "avgEnemySize": 42
+      }
+    },
+    {
       "id": "20261128-211502-ixai",
       "title": "Ariah Bloodmoon",
       "commanders": [
