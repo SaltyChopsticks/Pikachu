@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261219-180516-lekd",
+      "title": "Emperor Santa Claws",
+      "commanders": [
+        "Emperor Santa Claws"
+      ],
+      "guild": {
+        "id": "235CEB28-D634-E911-81AA-A77AA130EAB8",
+        "name": "Wait Till I Also Get My",
+        "tag": "BLoB"
+      },
+      "dateStart": "2026-12-19T23:05:16.000Z",
+      "dateEnd": "2026-12-20T00:26:24.895Z",
+      "dateLabel": "19/12/2026, 18:05:16 - 19/12/2026, 19:26:24",
+      "url": "https://saltychopsticks.github.io/Pikachu/?report=20261219-180516-lekd",
+      "publishedBy": "SaltyChopsticks",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 31,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 37,
+        "avgEnemySize": 37
+      }
+    },
+    {
       "id": "20261216-204448-w34o",
       "title": "Emperor Santa Claws",
       "commanders": [
