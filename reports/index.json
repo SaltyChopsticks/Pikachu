@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261227-190715-z50u",
+      "title": "Salty Chopsticks",
+      "commanders": [
+        "Salty Chopsticks"
+      ],
+      "guild": {
+        "id": "235CEB28-D634-E911-81AA-A77AA130EAB8",
+        "name": "Wait Till I Also Get My",
+        "tag": "BLoB"
+      },
+      "dateStart": "2026-12-28T00:07:15.000Z",
+      "dateEnd": "2026-12-28T00:44:25.615Z",
+      "dateLabel": "27/12/2026, 19:07:15 - 27/12/2026, 19:44:25",
+      "url": "https://saltychopsticks.github.io/Pikachu/?report=20261227-190715-z50u",
+      "publishedBy": "SaltyChopsticks",
+      "summary": {
+        "borderlandsPct": 0.35714285714285715,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 36,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 20,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 33,
+        "avgEnemySize": 42
+      }
+    },
+    {
       "id": "20261226-190718-40eu",
       "title": "Emperor Chopsticks",
       "commanders": [
