@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.35.0"
+    "version": "3.37.0"
   },
   "entries": [
+    {
+      "id": "20261227-203930-ujtc",
+      "title": "Salty Chopsticks",
+      "commanders": [
+        "Salty Chopsticks"
+      ],
+      "guild": {
+        "id": "235CEB28-D634-E911-81AA-A77AA130EAB8",
+        "name": "Wait Till I Also Get My",
+        "tag": "BLoB"
+      },
+      "dateStart": "2026-12-28T01:39:30.000Z",
+      "dateEnd": "2026-12-28T02:29:08.712Z",
+      "dateLabel": "27/12/2026, 20:39:30 - 27/12/2026, 21:29:08",
+      "url": "https://saltychopsticks.github.io/Pikachu/?report=20261227-203930-ujtc",
+      "publishedBy": "SaltyChopsticks",
+      "summary": {
+        "borderlandsPct": 0.35714285714285715,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 36,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 20,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 33,
+        "avgEnemySize": 42
+      }
+    },
     {
       "id": "20261227-190715-zg0y",
       "title": "Salty Chopsticks",
