@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.37.0"
+    "version": "3.37.1"
   },
   "entries": [
+    {
+      "id": "20261230-190608-twev",
+      "title": "Dont Talk To Me Bro",
+      "commanders": [
+        "Dont Talk To Me Bro"
+      ],
+      "guild": {
+        "id": "235CEB28-D634-E911-81AA-A77AA130EAB8",
+        "name": "Wait Till I Also Get My",
+        "tag": "BLoB"
+      },
+      "dateStart": "2026-12-31T00:06:08.000Z",
+      "dateEnd": "2026-12-31T01:39:48.919Z",
+      "dateLabel": "30/12/2026, 19:06:08 - 30/12/2026, 20:39:48",
+      "url": "https://saltychopsticks.github.io/Pikachu/?report=20261230-190608-twev",
+      "publishedBy": "SaltyChopsticks",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 17,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 40,
+        "avgEnemySize": 72
+      }
+    },
     {
       "id": "20261227-203930-z54f",
       "title": "Salty Chopsticks",
